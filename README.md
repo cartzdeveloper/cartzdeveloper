@@ -1,8 +1,8 @@
-# 💫 About Me:
+# 💫 Sobre mim:
 🚀 Desenvolvedor Full-Stack | Soluções Criativas 💻 Desenvolvimento Web<br>
 
 
-## 🌐 Socials:
+## 🌐 Rede Sociais:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hypertech_online) 
 
 # 💻 Tech Stack:
@@ -11,9 +11,6 @@
 ![](https://github-readme-stats.vercel.app/api?username=cartzdeveloper&theme=bear&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://nirzak-streak-stats.vercel.app/?user=cartzdeveloper&theme=bear&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=cartzdeveloper&theme=bear&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=cartzdeveloper&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=radical)
