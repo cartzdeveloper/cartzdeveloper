@@ -59,15 +59,6 @@ Utilizamos as melhores ferramentas do mercado para garantir performance e escala
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO_GITHUB&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO_GITHUB&layout=compact&theme=tokyonight"/>
-</div>
-
----
-
 <div align="center">
   <h3>🤝 Vamos construir o futuro juntos?</h3>
   <p>Entre em contato para um orçamento ou parceria.</p>
