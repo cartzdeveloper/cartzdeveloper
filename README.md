@@ -25,9 +25,9 @@ Do litoral de Alagoas para o mundo digital, entregamos excelência em cada linha
 
 ### 🛠️ O que nós fazemos
 
-| 💻 Desenvolvimento Web | ☁️ Registro de empresas no Google Maps & Apple Maps |
-| Sites institucionais, E-commerces e Sistemas Web robustos.|Cadastro da marca no Google Maps & Apple Maps de forma facilitada aumentando suas vendas. |
-
+| 💻 Desenvolvimento Web |  | ☁️  Registro de empresas no Google Maps & Apple Maps | |
+| :---: | :---: | :---: | :---: |
+| Sites institucionais, E-commerces e Sistemas Web robustos. | | Cadastro da marca no Google Maps & Apple Maps de forma facilitada aumentando suas vendas. ||
 ---
 
 ### 🧰 Nossa Stack Tecnológica
@@ -63,3 +63,4 @@ Utilizamos as melhores ferramentas do mercado para garantir performance e escala
   <p>Entre em contato para um orçamento ou parceria.</p>
   <p>© 2019 - 2025 Hyper Tech - Todos os direitos reservados.</p>
 </div>
+
