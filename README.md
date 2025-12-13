@@ -25,9 +25,9 @@ Do litoral de Alagoas para o mundo digital, entregamos excelência em cada linha
 
 ### 🛠️ O que nós fazemos
 
-| 💻 Desenvolvimento Web | 📱 Mobile Apps | ☁️ Infraestrutura & Cloud | 🔒 Segurança Digital |
+| 💻 Desenvolvimento Web | ☁️ Registro de empresas no Google Maps & Apple Maps |
 | :---: | :---: | :---: | :---: |
-| Sites institucionais, E-commerces e Sistemas Web robustos. | Aplicativos nativos e híbridos para iOS e Android. | Configuração de servidores, AWS/Azure e DevOps. | Consultoria em proteção de dados e cibersegurança. |
+| Sites institucionais, E-commerces e Sistemas Web robustos. | Cadastro da marca no Google Maps & Apple Maps de forma facilitada aumentando suas vendas. |
 
 ---
 
