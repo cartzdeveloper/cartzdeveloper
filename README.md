@@ -62,5 +62,5 @@ Utilizamos as melhores ferramentas do mercado para garantir performance e escala
 <div align="center">
   <h3>🤝 Vamos construir o futuro juntos?</h3>
   <p>Entre em contato para um orçamento ou parceria.</p>
-  <p>© 2024 Hyper Tech - Todos os direitos reservados.</p>
+  <p>© 2019 - 2025 Hyper Tech - Todos os direitos reservados.</p>
 </div>
