@@ -26,8 +26,7 @@ Do litoral de Alagoas para o mundo digital, entregamos excelência em cada linha
 ### 🛠️ O que nós fazemos
 
 | 💻 Desenvolvimento Web | ☁️ Registro de empresas no Google Maps & Apple Maps |
-| :---: | :---: | :---: | :---: |
-| Sites institucionais, E-commerces e Sistemas Web robustos. | Cadastro da marca no Google Maps & Apple Maps de forma facilitada aumentando suas vendas. |
+| Sites institucionais, E-commerces e Sistemas Web robustos.|Cadastro da marca no Google Maps & Apple Maps de forma facilitada aumentando suas vendas. |
 
 ---
 
