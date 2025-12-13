@@ -8,9 +8,8 @@
 <div align="center">
   
   [![Website](https://img.shields.io/badge/Website-www.hypertechal.com.br-blue?style=for-the-badge&logo=google-chrome)](https://www.hypertechal.com.br)
+  [![Filial - Mapeia Negócios](https://img.shields.io/badge/Website-www.mapeianegocios.com.br-blue?style=for-the-badge&logo=google-chrome)](https://www.mapeianegocios.com.br)
   [![Instagram](https://img.shields.io/badge/Instagram-Seguir-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/hypertechal)
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/company/hypertechal)
-  [![Email](https://img.shields.io/badge/Email-Fale%20Conosco-D14836?style=for-the-badge&logo=gmail)](mailto:contato@hypertechal.com.br)
 
 </div>
 
